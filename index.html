@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>セルキャリ｜営業経験を活かしてホワイト企業に入りたい！</title>
+<meta name="description" content="20代営業経験者に特化した転職エージェント紹介サービス。エージェント100社以上と提携し、非公開のホワイト求人をご紹介します。完全無料。">
+
+<!-- Open Graph -->
+<meta property="og:title" content="セルキャリ｜営業経験を活かしてホワイト企業へ">
+<meta property="og:description" content="20代営業経験者向け・非公開のホワイト求人を厳選紹介">
+<meta property="og:type" content="website">
+
+<style>
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+               "Yu Gothic", YuGothic, "Meiryo", sans-serif;
+  background: #fdf5f5;
+  color: #222;
+  line-height: 1.6;
+  font-size: 16px;
+  padding-bottom: 88px; /* space for sticky CTA */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ============================================
+   LP CONTAINER (mobile-first)
+   ============================================ */
+.lp-container {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #ffffff;
+  position: relative;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.06);
+}
+
+/* ============================================
+   SECTION
+   ============================================ */
+.section {
+  position: relative;
+  width: 100%;
+}
+
+.section img {
+  width: 100%;
+}
+
+/* ============================================
+   LOGO OVERLAYS (for sections 01 and 06)
+   ============================================ */
+.logo-overlay {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Section 01 (FV) — top */
+.logo-overlay--fv {
+  top: 4%;
+  width: 52%;
+}
+
+/* Logo placed BETWEEN Section 06 and Section 07 (not as overlay) */
+.logo-reveal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 20px 28px;
+  background: #ffffff;
+}
+.logo-reveal img {
+  width: 62%;
+  max-width: 300px;
+  height: auto;
+}
+
+.logo-overlay img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Fallback: styled text logo if logo.png is missing */
+.logo-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+.logo-fallback::before {
+  content: "S";
+  display: inline-flex;
+  width: 32px; height: 32px;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #8BC34A 0%, #4CAF50 100%);
+  color: white;
+  font-weight: 900;
+  font-size: 22px;
+  border-radius: 6px;
+}
+.logo-fallback::after {
+  content: "セルキャリ";
+  font-size: 20px;
+  font-weight: 800;
+  color: #424242;
+  letter-spacing: 0.02em;
+}
+
+/* ============================================
+   CTA BUTTON (LINE)
+   ============================================ */
+.cta-wrapper {
+  padding: 18px 20px 24px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.cta-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 280px;
+  width: 100%;
+  max-width: 380px;
+  padding: 18px 24px;
+  background: linear-gradient(180deg, #06C755 0%, #04AB48 100%);
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 12px rgba(6, 199, 85, 0.35),
+              0 2px 4px rgba(6, 199, 85, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  position: relative;
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+.cta-line:hover,
+.cta-line:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 2px 6px rgba(6, 199, 85, 0.35);
+}
+
+.cta-line__icon {
+  width: 28px;
+  height: 28px;
+  background: #ffffff;
+  color: #06C755;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.cta-line__note {
+  display: block;
+  margin-top: 8px;
+  color: #666;
+  font-size: 12px;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 12px rgba(6, 199, 85, 0.35); }
+  50% { box-shadow: 0 4px 20px rgba(6, 199, 85, 0.55); }
+}
+
+/* ============================================
+   STICKY BOTTOM CTA
+   ============================================ */
+.sticky-cta {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.08);
+  z-index: 100;
+}
+
+.sticky-cta__inner {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.sticky-cta .cta-line {
+  min-width: unset;
+  width: 100%;
+  max-width: unset;
+  padding: 14px 24px;
+  font-size: 17px;
+  animation: none;
+}
+
+/* ============================================
+   FOOTER INFO (minimal)
+   ============================================ */
+.lp-footer {
+  padding: 32px 20px 20px;
+  text-align: center;
+  color: #999;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.lp-footer a {
+  color: #888;
+  text-decoration: underline;
+  margin: 0 8px;
+}
+
+/* ============================================
+   DESKTOP
+   ============================================ */
+@media (min-width: 768px) {
+  body {
+    background: #f0ebeb;
+  }
+
+  .sticky-cta__inner {
+    max-width: 480px;
+  }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  .cta-line {
+    animation: none;
+  }
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Focus indicators */
+.cta-line:focus-visible {
+  outline: 3px solid #FFC107;
+  outline-offset: 3px;
+}
+</style>
+</head>
+<body>
+
+<!--
+  📝 実装時の注意
+  ========================
+  1. ロゴ画像「logo.png」をこのフォルダに配置してください（推奨：透過PNG）
+     配置できない場合は、フォールバックの文字ロゴが自動表示されます。
+
+  2. 追従 LINE ボタンの href="#LINE_URL_HERE" を
+     実際のLINE公式アカウントURLに置換してください（Sticky CTA 1箇所のみ）。
+-->
+
+<main class="lp-container">
+
+  <!-- ============================================
+       Section 01: FV (ロゴオーバーレイ)
+       ============================================ -->
+  <section class="section">
+    <img src="01_fv.png" alt="営業経験を活かしてホワイト企業に入りたい！">
+    <div class="logo-overlay logo-overlay--fv">
+      <img src="logo.png" alt="セルキャリ" onerror="this.parentElement.innerHTML='<div class=&quot;logo-fallback&quot;></div>'">
+    </div>
+  </section>
+<!-- ============================================
+       Section 02: 悩み相談リスト
+       ============================================ -->
+  <section class="section">
+    <img src="02_worries.png" alt="無料LINE登録で以下の悩みを相談！">
+  </section>
+<!-- ============================================
+       Section 03: 今回の対象
+       ============================================ -->
+  <section class="section">
+    <img src="03_target.png" alt="営業経験を活かしてホワイト企業に転職したい！">
+  </section>
+
+  <!-- ============================================
+       Section 04: 誤解解消
+       ============================================ -->
+  <section class="section">
+    <img src="04_misconception.png" alt="全然そんなことありません！">
+  </section>
+
+  <!-- ============================================
+       Section 05: ホワイト営業3特徴
+       ============================================ -->
+  <section class="section">
+    <img src="05_features.png" alt="ホワイト営業の特徴">
+  </section>
+<!-- ============================================
+       Section 06: 自力では無理
+       ============================================ -->
+  <section class="section">
+    <img src="06_self_impossible.png" alt="正直、ほぼ無理です。">
+  </section>
+  <!-- ロゴ単独配置（Section 06 直後に表示） -->
+  <div class="logo-reveal">
+    <img src="logo.png" alt="セルキャリ" onerror="this.parentElement.innerHTML='<div class=&quot;logo-fallback&quot;></div>'">
+  </div>
+
+  <!-- ============================================
+       Section 07: 100社提携
+       ============================================ -->
+  <section class="section">
+    <img src="07_100agents.png" alt="エージェント100社以上と提携">
+  </section>
+
+  <!-- ============================================
+       Section 08: プロがマッチング
+       ============================================ -->
+  <section class="section">
+    <img src="08_pro_matching.png" alt="あなたに最適なエージェントを紹介！">
+  </section>
+
+  <!-- ============================================
+       Section 09: 対象者＋条件
+       ============================================ -->
+  <section class="section">
+    <img src="09_eligible.png" alt="こんな隠れホワイト営業に転職したいなら">
+  </section>
+
+  <!-- ============================================
+       Section 10: 中間CTA
+       ============================================ -->
+  <section class="section">
+    <img src="10_cta_prompt.png" alt="あなたの希望を教えてください！">
+  </section>
+<!-- ============================================
+       Section 11: カウンセラー①
+       ============================================ -->
+  <section class="section">
+    <img src="11_counselor1.png" alt="田中 健司 — 営業職の最適解を見つけます！">
+  </section>
+
+  <!-- ============================================
+       Section 12: カウンセラー②
+       ============================================ -->
+  <section class="section">
+    <img src="12_counselor2.png" alt="佐々木 翔 — どこまでも併走するキャリア支援">
+  </section>
+<!-- ============================================
+       Section 13: 最終CTA
+       ============================================ -->
+  <section class="section">
+    <img src="13_final_cta.png" alt="『セルキャリ』は最初から最後まで完全無料です！">
+  </section>
+<!-- ============================================
+       Footer
+       ============================================ -->
+  <footer class="lp-footer">
+    <p>
+      <a href="#privacy">プライバシーポリシー</a>
+      <a href="#terms">利用規約</a>
+      <a href="#contact">お問い合わせ</a>
+    </p>
+    <p style="margin-top: 8px;">&copy; セルキャリ</p>
+  </footer>
+
+</main>
+
+<!-- ============================================
+     STICKY BOTTOM CTA (常時表示)
+     ============================================ -->
+<div class="sticky-cta" role="complementary" aria-label="固定CTA">
+  <div class="sticky-cta__inner">
+    <a href="#LINE_URL_HERE" class="cta-line">
+      <span class="cta-line__icon">✉</span>
+      LINEで無料キャリア相談する
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
